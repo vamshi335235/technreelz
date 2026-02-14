@@ -1,0 +1,108 @@
+/* MENU SHOW Y HIDDEN */
+const navMenu = document.getElementById('nav-menu'),
+      navToggle = document.getElementById('nav-toggle'),
+      navClose = document.getElementById('nav-close')
+
+/* MENU SHOW */
+if(navToggle){
+    navToggle.addEventListener('click', () =>{
+        navMenu.classList.add('show-menu')
+    })
+}
+
+/* MENU HIDDEN */
+if(navClose){
+    navClose.addEventListener('click', () =>{
+        navMenu.classList.remove('show-menu')
+    })
+}
+
+/* REMOVE MENU MOBILE */
+const navLink = document.querySelectorAll('.nav__link')
+
+function linkAction(){
+    const navMenu = document.getElementById('nav-menu')
+    // When we click on each nav__link, we remove the show-menu class
+    navMenu.classList.remove('show-menu')
+}
+navLink.forEach(n => n.addEventListener('click', linkAction))
+
+/* CHANGE BACKGROUND HEADER */
+function scrollHeader(){
+    const header = document.getElementById('header')
+    // When the scroll is greater than 50 viewport height, add the scroll-header class to the header tag
+    if(this.scrollY >= 50) header.classList.add('scroll-header'); else header.classList.remove('scroll-header')
+}
+window.addEventListener('scroll', scrollHeader)
+
+/* SCROLL SECTIONS ACTIVE LINK */
+const sections = document.querySelectorAll('section[id]')
+
+function scrollActive(){
+    const scrollY = window.pageYOffset
+
+    sections.forEach(current =>{
+        const sectionHeight = current.offsetHeight,
+              sectionTop = current.offsetTop - 58,
+              sectionId = current.getAttribute('id')
+
+        if(scrollY > sectionTop && scrollY <= sectionTop + sectionHeight){
+            document.querySelector('.nav__menu a[href*=' + sectionId + ']').classList.add('active-link')
+        }else{
+            document.querySelector('.nav__menu a[href*=' + sectionId + ']').classList.remove('active-link')
+        }
+    })
+}
+window.addEventListener('scroll', scrollActive)
+
+/* SCROLL REVEAL ANIMATION */
+const observerOptions = {
+    threshold: 0.25
+};
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('appear');
+        }
+    });
+}, observerOptions);
+
+document.querySelectorAll('section, .service__card, .why__item, .work__card, .package__card, .testimonial__card').forEach(el => {
+    el.classList.add('fade-in');
+    observer.observe(el);
+});
+
+/* WORK FILTER */
+const filterItems = document.querySelectorAll('.work__item');
+const workCards = document.querySelectorAll('.work__card');
+
+filterItems.forEach(item => {
+    item.addEventListener('click', function() {
+        // Change active class
+        filterItems.forEach(i => i.classList.remove('active-work'));
+        this.classList.add('active-work');
+
+        const filterValue = this.getAttribute('data-filter');
+
+        workCards.forEach(card => {
+            if (filterValue === 'all' || card.classList.contains(filterValue)) {
+                card.style.display = 'block';
+                setTimeout(() => card.style.opacity = '1', 10);
+            } else {
+                card.style.opacity = '0';
+                setTimeout(() => card.style.display = 'none', 300);
+            }
+        });
+    });
+});
+
+/* FORM SUBMISSION */
+const contactForm = document.querySelector('.contact__form');
+if(contactForm) {
+    contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        alert('Thank you for reaching out! We will get back to you soon.');
+        contactForm.reset();
+    });
+}

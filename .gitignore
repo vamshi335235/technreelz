@@ -1,0 +1,15 @@
+# General
+.DS_Store
+node_modules/
+.env
+
+# Frontend
+frontend/dist/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# Backend
+backend/.env
+backend/node_modules/

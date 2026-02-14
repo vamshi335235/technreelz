@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNReelz | All-In-One Digital Growth Platform</title>
+    <meta name="description"
+        content="TechNReelz helps businesses build, promote, and scale with custom web development, app development, content production, and digital marketing solutions.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <!-- Sticky Header -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">TechN<span>Reelz</span></a>
+
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#home" class="nav__link active-link">Home</a></li>
+                    <li class="nav__item"><a href="#services" class="nav__link">Services</a></li>
+                    <li class="nav__item"><a href="#work" class="nav__link">Our Work</a></li>
+                    <li class="nav__item"><a href="#packages" class="nav__link">Packages</a></li>
+                    <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+                </ul>
+                <div class="nav__close" id="nav-close"><i class="fa-solid fa-xmark"></i></div>
+            </div>
+
+            <div class="nav__btns">
+                <a href="#contact" class="btn btn--primary">Free Consultation</a>
+                <div class="nav__toggle" id="nav-toggle"><i class="fa-solid fa-bars"></i></div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="hero section" id="home">
+            <div class="container hero__container grid">
+                <div class="hero__content">
+
+                    <h1 class="hero__title">Go Online. <br>Get Noticed. <br><span>Grow Faster.</span></h1>
+                    <p class="hero__services-line">Web Development • App Development • Content Production • Promotions •
+                        Events</p>
+                    <p class="hero__description">
+                        We create websites, apps, and promotions to help your business grow online.
+                    </p>
+                    <div class="hero__btns">
+                        <a href="#contact" class="btn btn--gradient">Get Free Consultation</a>
+                        <a href="#work" class="btn btn--outline">View Our Work</a>
+                    </div>
+                </div>
+
+                <div class="hero__visual">
+                    <div class="visual__blob"></div>
+                    <img src="assets/hero_banner_v2.png"
+                        onerror="this.src='https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&q=80&w=1200'"
+                        alt="Modern Digital Agency Workspace" class="hero__img">
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services section" id="services">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Our Services</h2>
+                    <p class="section__subtitle">Complete digital solutions designed to grow your business.</p>
+                </div>
+
+                <div class="services__container grid">
+                    <!-- Web Dev -->
+                    <div class="service__card">
+                        <div class="service__img-container">
+                            <img src="assets/web_dev_service.png"
+                                onerror="this.src='https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800'"
+                                alt="Web Development" class="service__card-img">
+                        </div>
+                        <div class="service__icon"><i class="fa-solid fa-code"></i></div>
+                        <h3 class="service__title">Web Development</h3>
+                        <p class="service__description">Custom business websites, ecommerce platforms & landing pages.
+                        </p>
+                    </div>
+                    <!-- App Dev -->
+                    <div class="service__card">
+                        <div class="service__img-container">
+                            <img src="assets/app_dev_service.png"
+                                onerror="this.src='https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&q=80&w=800'"
+                                alt="App Development" class="service__card-img">
+                        </div>
+                        <div class="service__icon"><i class="fa-solid fa-mobile-screen"></i></div>
+                        <h3 class="service__title">App Development</h3>
+                        <p class="service__description">Scalable Android & iOS applications tailored for your brand.</p>
+                    </div>
+                    <!-- Content -->
+                    <div class="service__card">
+                        <div class="service__img-container">
+                            <img src="assets/content_production.png"
+                                onerror="this.src='https://images.unsplash.com/photo-1492691523567-6170c3608d51?auto=format&fit=crop&q=80&w=800'"
+                                alt="Content Production" class="service__card-img">
+                        </div>
+                        <div class="service__icon"><i class="fa-solid fa-video"></i></div>
+                        <h3 class="service__title">Content Production</h3>
+                        <p class="service__description">Instagram Reels, YouTube Shorts & Full-Length Video Production.
+                        </p>
+                    </div>
+                    <!-- Promotions -->
+                    <div class="service__card">
+                        <div class="service__img-container">
+                            <img src="assets/digital_promotions.png"
+                                onerror="this.src='https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&q=80&w=800'"
+                                alt="Digital Promotions" class="service__card-img">
+                        </div>
+                        <div class="service__icon"><i class="fa-solid fa-bullhorn"></i></div>
+                        <h3 class="service__title">Digital Promotions</h3>
+                        <p class="service__description">Influencer marketing, brand campaigns & targeted promotions.</p>
+                    </div>
+                    <!-- Events -->
+                    <div class="service__card">
+                        <div class="service__img-container">
+                            <img src="assets/events_service.png"
+                                onerror="this.src='https://images.unsplash.com/photo-1540575861501-7ad0582373f2?auto=format&fit=crop&q=80&w=800'"
+                                alt="Events" class="service__card-img">
+                        </div>
+                        <div class="service__icon"><i class="fa-solid fa-calendar-check"></i></div>
+                        <h3 class="service__title">Events</h3>
+                        <p class="service__description">Corporate events, brand launches & social event management.</p>
+                    </div>
+                    <!-- Photography -->
+                    <div class="service__card">
+                        <div class="service__img-container">
+                            <img src="assets/photography_service.png"
+                                onerror="this.src='https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&q=80&w=800'"
+                                alt="Photography" class="service__card-img">
+                        </div>
+                        <div class="service__icon"><i class="fa-solid fa-camera"></i></div>
+                        <h3 class="service__title">Photography</h3>
+                        <p class="service__description">Weddings, Haldi, Product Shoots & Professional Brand
+                            Photography.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section class="why section">
+            <div class="container why__container">
+                <div class="section__header">
+                    <h2 class="section__title">Why TechNReelz?</h2>
+                </div>
+
+                <div class="why__grid grid">
+                    <div class="why__item">
+                        <div class="why__icon"><i class="fa-solid fa-layer-group"></i></div>
+                        <div class="why__text">
+                            <h4>All-In-One Digital Platform</h4>
+                            <p>Build, promote, and scale without needing multiple vendors.</p>
+                        </div>
+                    </div>
+                    <div class="why__item">
+                        <div class="why__icon"><i class="fa-solid fa-lightbulb"></i></div>
+                        <div class="why__text">
+                            <h4>Creative + Technical Expertise</h4>
+                            <p>Balancing high-end design with robust technical foundations.</p>
+                        </div>
+                    </div>
+                    <div class="why__item">
+                        <div class="why__icon"><i class="fa-solid fa-users-viewfinder"></i></div>
+                        <div class="why__text">
+                            <h4>Strong Influencer Network</h4>
+                            <p>Access to top influencers to boost your brand reach instantly.</p>
+                        </div>
+                    </div>
+                    <div class="why__item">
+                        <div class="why__icon"><i class="fa-solid fa-chart-line"></i></div>
+                        <div class="why__text">
+                            <h4>Result-Oriented Campaigns</h4>
+                            <p>Our focus is on your ROI and measurable business growth.</p>
+                        </div>
+                    </div>
+                    <div class="why__item">
+                        <div class="why__icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div class="why__text">
+                            <h4>Hyderabad Based, Pan-India Reach</h4>
+                            <p>Local understanding with a vision for national scalability.</p>
+                        </div>
+                    </div>
+                    <div class="why__item">
+                        <div class="why__icon"><i class="fa-solid fa-handshake-angle"></i></div>
+                        <div class="why__text">
+                            <h4>End-to-End Business Support</h4>
+                            <p>Dedicated support at every stage of your digital journey.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Work Section -->
+        <section class="work section" id="work">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Our Work</h2>
+                </div>
+
+                <div class="work__filters">
+                    <span class="work__item active-work" data-filter="all">All</span>
+                    <span class="work__item" data-filter="web">Websites</span>
+                    <span class="work__item" data-filter="promo">Promotions</span>
+                    <span class="work__item" data-filter="reels">Reels</span>
+                    <span class="work__item" data-filter="events">Events</span>
+                    <span class="work__item" data-filter="photo">Photography</span>
+                </div>
+
+                <div class="work__container grid">
+                    <!-- Web Development -->
+                    <div class="work__card mix web">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800"
+                            alt="E-commerce Platform" class="work__img">
+                        <div class="work__content">
+                            <h3 class="work__title">Luxe Fashion E-com</h3>
+                            <p class="work__desc">Custom Shopify store with premium UX for a high-end brand.</p>
+                            <a href="#" target="_blank" class="work__button">View Campaign <i
+                                    class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- App Development -->
+                    <div class="work__card mix app">
+                        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&q=80&w=800"
+                            alt="Food Delivery App" class="work__img">
+                        <div class="work__content">
+                            <h3 class="work__title">ExpressEats App</h3>
+                            <p class="work__desc">Intuitive food delivery application for local vendors.</p>
+                            <a href="#" target="_blank" class="work__button">View Campaign <i
+                                    class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Reels -->
+                    <div class="work__card mix reels">
+                        <div class="video__container">
+                            <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&q=80&w=800"
+                                alt="Viral IG Reel" class="work__img">
+                            <div class="video__overlay"><i class="fa-solid fa-play"></i></div>
+                        </div>
+                        <div class="work__content">
+                            <h3 class="work__title">Cafe Viral Campaign</h3>
+                            <p class="work__desc">Reached 1M+ views for an artisan cafe in Hyderabad.</p>
+                            <a href="#" target="_blank" class="work__button">View Reel <i
+                                    class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Photography -->
+                    <div class="work__card mix photo">
+                        <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&q=80&w=800"
+                            alt="Wedding Shoot" class="work__img">
+                        <div class="work__content">
+                            <h3 class="work__title">Grand Wedding Shoot</h3>
+                            <p class="work__desc">Cinematic wedding coverage with high-end post-production.</p>
+                            <a href="#" target="_blank" class="work__button">View Gallery <i
+                                    class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Events -->
+                    <div class="work__card mix events">
+                        <img src="https://images.unsplash.com/photo-1540575861501-7ad0582373f2?auto=format&fit=crop&q=80&w=800"
+                            alt="Tech Expo" class="work__img">
+                        <div class="work__content">
+                            <h3 class="work__title">HyderTech Expo 2025</h3>
+                            <p class="work__desc">Full scale event management and digital coverage.</p>
+                            <a href="#" target="_blank" class="work__button">View Event <i
+                                    class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Promotions -->
+                    <div class="work__card mix promo">
+                        <img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&q=80&w=800"
+                            alt="Influencer Campaign" class="work__img">
+                        <div class="work__content">
+                            <h3 class="work__title">Startup Launch Gear</h3>
+                            <p class="work__desc">Integrated influencer marketing campaign for a niche startup.</p>
+                            <a href="#" target="_blank" class="work__button">View Campaign <i
+                                    class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Packages Section -->
+        <section class="packages section" id="packages">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Choose Your Growth Plan</h2>
+                </div>
+
+                <div class="packages__container grid">
+                    <!-- Starter -->
+                    <div class="package__card">
+                        <h3 class="package__name">Starter Plan</h3>
+                        <ul class="package__list">
+                            <li><i class="fa-solid fa-check"></i> Business Website</li>
+                            <li><i class="fa-solid fa-check"></i> Basic SEO Setup</li>
+                            <li><i class="fa-solid fa-check"></i> 1 Promotional Reel</li>
+                        </ul>
+                        <a href="#contact" class="btn btn--outline">Get Started</a>
+                    </div>
+                    <!-- Growth (Highlighted) -->
+                    <div class="package__card package__card--highlighted">
+                        <div class="package__badge">Most Popular</div>
+                        <h3 class="package__name">Growth Plan</h3>
+                        <ul class="package__list">
+                            <li><i class="fa-solid fa-check"></i> Website + App</li>
+                            <li><i class="fa-solid fa-check"></i> 5 Reels</li>
+                            <li><i class="fa-solid fa-check"></i> Influencer Promotion</li>
+                            <li><i class="fa-solid fa-check"></i> Social Media Setup</li>
+                        </ul>
+                        <a href="#contact" class="btn btn--white">Get Started</a>
+                    </div>
+                    <!-- Premium -->
+                    <div class="package__card">
+                        <h3 class="package__name">Premium Plan</h3>
+                        <ul class="package__list">
+                            <li><i class="fa-solid fa-check"></i> Full Content Production</li>
+                            <li><i class="fa-solid fa-check"></i> Influencer Campaign</li>
+                            <li><i class="fa-solid fa-check"></i> Event Coverage</li>
+                            <li><i class="fa-solid fa-check"></i> Complete Digital Branding</li>
+                        </ul>
+                        <a href="#contact" class="btn btn--outline">Get Started</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials section">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">What Our Clients Say</h2>
+                </div>
+
+                <div class="testimonials__container grid">
+                    <div class="testimonial__card">
+                        <p class="testimonial__quote">"TechNReelz transformed our digital footprint in Hyderabad. Their
+                            reels specifically helped us reach a younger audience effectively."</p>
+                        <div class="testimonial__client">
+                            <span class="client__name">Ananya Rao</span>
+                            <span class="client__business">Founder, Urban Cafe</span>
+                        </div>
+                    </div>
+                    <div class="testimonial__card">
+                        <p class="testimonial__quote">"The all-in-one approach is a lifesaver. Website, app, and
+                            promotions handled seamlessly under one roof."</p>
+                        <div class="testimonial__client">
+                            <span class="client__name">Vikram Reddy</span>
+                            <span class="client__business">CEO, TechScale Solutions</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section" id="contact">
+            <div class="container contact__container grid">
+                <div class="contact__info">
+                    <h2 class="section__title">Let's Build Your <br>Digital Success</h2>
+                    <div class="contact__details">
+                        <div class="contact__item">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>+91 90000 00000</span>
+                        </div>
+                        <div class="contact__item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>hello@technreelz.com</span>
+                        </div>
+                        <div class="contact__item">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>Hyderabad, India</span>
+                        </div>
+                    </div>
+                    <a href="https://wa.me/919000000000" class="btn btn--whatsapp"><i class="fa-brands fa-whatsapp"></i>
+                        WhatsApp Quick Contact</a>
+                    <div class="contact__img-container">
+                        <img src="assets/contact_consultation.png"
+                            onerror="this.src='https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=800'"
+                            alt="Consultation" class="contact__img">
+                    </div>
+                </div>
+
+                <form action="" class="contact__form">
+                    <div class="form__group">
+                        <input type="text" placeholder="Name" class="form__input" required>
+                    </div>
+                    <div class="form__group">
+                        <input type="tel" placeholder="Phone" class="form__input" required>
+                    </div>
+                    <div class="form__group">
+                        <input type="email" placeholder="Email" class="form__input" required>
+                    </div>
+                    <div class="form__group">
+                        <select class="form__input">
+                            <option value="" disabled selected>Service Required</option>
+                            <option value="web">Website Development</option>
+                            <option value="app">App Development</option>
+                            <option value="promo">Promotions</option>
+                            <option value="reels">Reels / Content</option>
+                            <option value="events">Events</option>
+                            <option value="photo">Photography</option>
+                            <option value="all">Full Digital Setup</option>
+                        </select>
+                    </div>
+                    <div class="form__group">
+                        <textarea placeholder="Message" class="form__input form__textarea"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--gradient btn--full">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer__container grid">
+            <div class="footer__content">
+                <a href="#" class="footer__logo">TechN<span>Reelz</span></a>
+                <p class="footer__description">Your All-In-One Digital Growth Platform.</p>
+                <div class="footer__socials">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+            </div>
+
+            <div class="footer__links">
+                <h4 class="footer__title">Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#work">Our Work</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__links">
+                <h4 class="footer__title">Services</h4>
+                <ul>
+                    <li><a href="#">Web Dev</a></li>
+                    <li><a href="#">App Dev</a></li>
+                    <li><a href="#">Content</a></li>
+                    <li><a href="#">Events</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__links">
+                <h4 class="footer__title">Location</h4>
+                <p>Hyderabad, India</p>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <p>&copy; 2026 TechNReelz. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Sticky Consultation Button (Mobile) -->
+    <a href="#contact" class="sticky-btn">Book Free Consultation</a>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
